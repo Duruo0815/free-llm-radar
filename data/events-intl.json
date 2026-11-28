@@ -1,5 +1,12 @@
 [
   {
+    "t": "2026-11-28T20:39:11.162Z",
+    "type": "down",
+    "view": "intl",
+    "id": "yuluoqianxi",
+    "name": "雨落千息开放平台"
+  },
+  {
     "t": "2026-11-27T21:43:48.360Z",
     "type": "models-",
     "view": "intl",
@@ -1418,12 +1425,5 @@
     "view": "intl",
     "id": "trae",
     "name": "Trae 国内版"
-  },
-  {
-    "t": "2026-10-10T06:15:53.279Z",
-    "type": "down",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
   }
 ]
