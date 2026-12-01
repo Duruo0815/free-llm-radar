@@ -27,13 +27,13 @@
     "ovh": true,
     "huggingface": true,
     "minimax": true,
-    "stepfun": false,
+    "stepfun": true,
     "tokenrouter": true,
     "sensenova": true,
     "bai": true,
     "zai": true,
     "vercel-gateway": true,
-    "a4f": false,
+    "a4f": true,
     "zukijourney": false,
     "aixplain": true,
     "zcode": true,
@@ -65,5 +65,5 @@
     "vgpt": 3
   },
   "deadlineFlags": {},
-  "notifiedAt": "2026-11-30T09:03:57.972Z"
+  "notifiedAt": "2026-12-01T02:57:30.960Z"
 }

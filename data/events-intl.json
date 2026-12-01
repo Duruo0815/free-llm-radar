@@ -1,5 +1,19 @@
 [
   {
+    "t": "2026-12-01T02:57:30.847Z",
+    "type": "up",
+    "view": "intl",
+    "id": "stepfun",
+    "name": "阶跃星辰"
+  },
+  {
+    "t": "2026-12-01T02:57:30.847Z",
+    "type": "up",
+    "view": "intl",
+    "id": "a4f",
+    "name": "A4F"
+  },
+  {
     "t": "2026-11-30T09:03:57.865Z",
     "type": "up",
     "view": "intl",
@@ -1411,19 +1425,5 @@
     "view": "intl",
     "id": "stepfun",
     "name": "阶跃星辰"
-  },
-  {
-    "t": "2026-10-10T13:01:41.346Z",
-    "type": "up",
-    "view": "intl",
-    "id": "qianfan",
-    "name": "百度千帆"
-  },
-  {
-    "t": "2026-10-10T13:01:41.346Z",
-    "type": "down",
-    "view": "intl",
-    "id": "trae",
-    "name": "Trae 国内版"
   }
 ]
