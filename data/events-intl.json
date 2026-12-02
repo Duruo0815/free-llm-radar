@@ -1,5 +1,12 @@
 [
   {
+    "t": "2026-12-02T03:31:51.683Z",
+    "type": "down",
+    "view": "intl",
+    "id": "google-ai-studio",
+    "name": "Google AI Studio"
+  },
+  {
     "t": "2026-12-01T02:57:30.847Z",
     "type": "up",
     "view": "intl",
@@ -1418,12 +1425,5 @@
     "view": "intl",
     "id": "qianfan",
     "name": "百度千帆"
-  },
-  {
-    "t": "2026-10-10T21:56:33.397Z",
-    "type": "up",
-    "view": "intl",
-    "id": "stepfun",
-    "name": "阶跃星辰"
   }
 ]

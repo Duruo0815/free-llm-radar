@@ -10,7 +10,7 @@
     "ark": true,
     "qianfan": true,
     "moonshot": true,
-    "google-ai-studio": true,
+    "google-ai-studio": false,
     "openrouter": true,
     "groq": true,
     "cerebras": true,
@@ -65,5 +65,5 @@
     "vgpt": 3
   },
   "deadlineFlags": {},
-  "notifiedAt": "2026-12-01T02:57:30.960Z"
+  "notifiedAt": "2026-12-02T03:31:51.791Z"
 }

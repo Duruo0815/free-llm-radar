@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-01T02:57:30.808Z",
+  "lastRun": "2026-12-02T03:31:51.636Z",
   "sites": {
     "openrouter": {
       "count": 13,
@@ -15,8 +15,8 @@
         "nvidia/nemotron-3.5-lightning:free",
         "nvidia/nemotron-3.5-super-vl:free",
         "openrouter/free",
-        "particle-ai/particle-1:free",
-        "recursive/flint-v1.0:free"
+        "recursive/flint-v1.0:free",
+        "scaledown/toolcall:free"
       ]
     },
     "tokenrouter": {
