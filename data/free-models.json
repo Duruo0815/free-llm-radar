@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-04T21:16:50.838Z",
+  "lastRun": "2026-12-05T08:16:23.571Z",
   "sites": {
     "openrouter": {
-      "count": 15,
+      "count": 16,
       "models": [
         "baidu/ernie-5.5-flash-preview:free",
         "google/gemma-4-26b-a4b-it:free",
@@ -18,6 +18,7 @@
         "particle-ai/particle-1:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
+        "stealth/tinsel-alpha",
         "~recursive/flint-latest:free"
       ]
     },
