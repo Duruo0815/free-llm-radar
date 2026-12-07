@@ -55,15 +55,15 @@
     "antigravity": true,
     "qoder": true,
     "kilo": true,
-    "poe": false,
+    "poe": true,
     "scnet": true,
     "tokenhub": true
   },
   "free": {
-    "openrouter": 16,
+    "openrouter": 15,
     "tokenrouter": 2,
     "vgpt": 3
   },
   "deadlineFlags": {},
-  "notifiedAt": "2026-12-06T08:00:34.933Z"
+  "notifiedAt": "2026-12-07T08:58:32.250Z"
 }
