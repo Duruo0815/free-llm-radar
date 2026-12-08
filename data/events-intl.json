@@ -1,5 +1,12 @@
 [
   {
+    "t": "2026-12-08T19:07:26.730Z",
+    "type": "up",
+    "view": "intl",
+    "id": "codegeex",
+    "name": "CodeGeeX"
+  },
+  {
     "t": "2026-12-08T02:38:58.340Z",
     "type": "down",
     "view": "intl",
@@ -1420,12 +1427,5 @@
     "view": "intl",
     "id": "qianfan",
     "name": "百度千帆"
-  },
-  {
-    "t": "2026-10-16T16:52:49.209Z",
-    "type": "down",
-    "view": "intl",
-    "id": "stepfun",
-    "name": "阶跃星辰"
   }
 ]
