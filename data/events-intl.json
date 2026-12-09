@@ -1,5 +1,26 @@
 [
   {
+    "t": "2026-12-09T11:52:52.081Z",
+    "type": "down",
+    "view": "intl",
+    "id": "qianfan",
+    "name": "百度千帆"
+  },
+  {
+    "t": "2026-12-09T11:52:52.081Z",
+    "type": "down",
+    "view": "intl",
+    "id": "stepfun",
+    "name": "阶跃星辰"
+  },
+  {
+    "t": "2026-12-09T11:52:52.081Z",
+    "type": "down",
+    "view": "intl",
+    "id": "codegeex",
+    "name": "CodeGeeX"
+  },
+  {
     "t": "2026-12-08T19:07:26.730Z",
     "type": "up",
     "view": "intl",
@@ -1405,27 +1426,5 @@
     "view": "intl",
     "id": "yuluoqianxi",
     "name": "雨落千息开放平台"
-  },
-  {
-    "t": "2026-10-16T21:41:20.590Z",
-    "type": "down",
-    "view": "intl",
-    "id": "chatanywhere",
-    "name": "ChatAnywhere 免费API"
-  },
-  {
-    "t": "2026-10-16T21:41:20.590Z",
-    "type": "models+",
-    "view": "intl",
-    "id": "openrouter",
-    "name": "OpenRouter",
-    "detail": "免费模型 18 → 19"
-  },
-  {
-    "t": "2026-10-16T16:52:49.209Z",
-    "type": "down",
-    "view": "intl",
-    "id": "qianfan",
-    "name": "百度千帆"
   }
 ]
