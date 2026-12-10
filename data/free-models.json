@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-10T03:29:45.758Z",
+  "lastRun": "2026-12-10T23:31:45.519Z",
   "sites": {
     "openrouter": {
-      "count": 15,
+      "count": 14,
       "models": [
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
@@ -15,7 +15,6 @@
         "nvidia/nemotron-3.5-lightning:free",
         "nvidia/nemotron-3.5-super-vl:free",
         "openrouter/free",
-        "particle-ai/particle-1:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
         "~recursive/flint-latest:free"
