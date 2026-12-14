@@ -60,10 +60,10 @@
     "tokenhub": true
   },
   "free": {
-    "openrouter": 14,
-    "tokenrouter": 2,
+    "openrouter": 16,
+    "tokenrouter": 3,
     "vgpt": 3
   },
   "deadlineFlags": {},
-  "notifiedAt": "2026-12-13T04:59:18.251Z"
+  "notifiedAt": "2026-12-14T14:55:07.918Z"
 }

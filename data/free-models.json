@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-13T22:06:22.505Z",
+  "lastRun": "2026-12-14T14:55:07.783Z",
   "sites": {
     "openrouter": {
-      "count": 14,
+      "count": 16,
       "models": [
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
@@ -17,14 +17,17 @@
         "openrouter/free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
-        "~recursive/flint-latest:free"
+        "z-ai/glm-5.3:free",
+        "~recursive/flint-latest:free",
+        "~z-ai/glm-latest:free"
       ]
     },
     "tokenrouter": {
-      "count": 2,
+      "count": 3,
       "models": [
         "deepseek/deepseek-v4.1-flash-1017-free",
-        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "z-ai/glm-5.3-flash-free"
       ]
     },
     "vgpt": {
