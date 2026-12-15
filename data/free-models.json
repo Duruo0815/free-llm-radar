@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-14T14:55:07.783Z",
+  "lastRun": "2026-12-15T14:18:58.875Z",
   "sites": {
     "openrouter": {
       "count": 16,
@@ -23,9 +23,10 @@
       ]
     },
     "tokenrouter": {
-      "count": 3,
+      "count": 4,
       "models": [
         "deepseek/deepseek-v4.1-flash-1017-free",
+        "deepseek/deepseek-v4.1-flash-1214-free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "z-ai/glm-5.3-flash-free"
       ]
