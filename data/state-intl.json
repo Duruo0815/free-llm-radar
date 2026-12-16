@@ -8,7 +8,7 @@
     "spark": true,
     "bailian": true,
     "ark": true,
-    "qianfan": false,
+    "qianfan": true,
     "moonshot": true,
     "google-ai-studio": true,
     "openrouter": true,
@@ -55,15 +55,15 @@
     "antigravity": true,
     "qoder": true,
     "kilo": true,
-    "poe": false,
+    "poe": true,
     "scnet": true,
     "tokenhub": true
   },
   "free": {
-    "openrouter": 16,
+    "openrouter": 17,
     "tokenrouter": 4,
     "vgpt": 3
   },
   "deadlineFlags": {},
-  "notifiedAt": "2026-12-15T14:18:58.982Z"
+  "notifiedAt": "2026-12-16T08:56:45.131Z"
 }
