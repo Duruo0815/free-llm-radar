@@ -1,5 +1,19 @@
 [
   {
+    "t": "2026-12-17T13:39:48.648Z",
+    "type": "up",
+    "view": "intl",
+    "id": "codegeex",
+    "name": "CodeGeeX"
+  },
+  {
+    "t": "2026-12-17T13:39:48.648Z",
+    "type": "up",
+    "view": "intl",
+    "id": "poe",
+    "name": "Poe"
+  },
+  {
     "t": "2026-12-17T06:25:09.373Z",
     "type": "down",
     "view": "intl",
@@ -1415,20 +1429,5 @@
     "view": "intl",
     "id": "stepfun",
     "name": "阶跃星辰"
-  },
-  {
-    "t": "2026-10-20T05:09:05.532Z",
-    "type": "down",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
-  },
-  {
-    "t": "2026-10-20T05:09:05.532Z",
-    "type": "models+",
-    "view": "intl",
-    "id": "tokenrouter",
-    "name": "TokenRouter",
-    "detail": "免费模型 3 → 4"
   }
 ]
