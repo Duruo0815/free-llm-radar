@@ -1,5 +1,19 @@
 [
   {
+    "t": "2026-12-18T05:46:59.053Z",
+    "type": "up",
+    "view": "intl",
+    "id": "qianfan",
+    "name": "百度千帆"
+  },
+  {
+    "t": "2026-12-18T05:46:59.053Z",
+    "type": "up",
+    "view": "intl",
+    "id": "codegeex",
+    "name": "CodeGeeX"
+  },
+  {
     "t": "2026-12-17T22:33:37.556Z",
     "type": "down",
     "view": "intl",
@@ -1415,19 +1429,5 @@
     "view": "intl",
     "id": "qianfan",
     "name": "百度千帆"
-  },
-  {
-    "t": "2026-10-20T11:59:24.556Z",
-    "type": "up",
-    "view": "intl",
-    "id": "stepfun",
-    "name": "阶跃星辰"
-  },
-  {
-    "t": "2026-10-20T11:59:24.556Z",
-    "type": "up",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
   }
 ]
