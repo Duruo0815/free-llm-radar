@@ -1,5 +1,19 @@
 [
   {
+    "t": "2026-12-19T21:36:59.642Z",
+    "type": "up",
+    "view": "intl",
+    "id": "qianfan",
+    "name": "百度千帆"
+  },
+  {
+    "t": "2026-12-19T21:36:59.642Z",
+    "type": "down",
+    "view": "intl",
+    "id": "poe",
+    "name": "Poe"
+  },
+  {
     "t": "2026-12-19T05:48:23.374Z",
     "type": "down",
     "view": "intl",
@@ -1416,20 +1430,5 @@
     "view": "intl",
     "id": "trae",
     "name": "Trae 国内版"
-  },
-  {
-    "t": "2026-10-21T12:13:50.582Z",
-    "type": "up",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
-  },
-  {
-    "t": "2026-10-21T12:13:50.582Z",
-    "type": "models-",
-    "view": "intl",
-    "id": "tokenrouter",
-    "name": "TokenRouter",
-    "detail": "免费模型 4 → 3"
   }
 ]
