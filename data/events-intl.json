@@ -1,5 +1,12 @@
 [
   {
+    "t": "2026-12-20T05:41:10.819Z",
+    "type": "up",
+    "view": "intl",
+    "id": "poe",
+    "name": "Poe"
+  },
+  {
     "t": "2026-12-19T21:36:59.642Z",
     "type": "up",
     "view": "intl",
@@ -1423,12 +1430,5 @@
     "view": "intl",
     "id": "stepfun",
     "name": "阶跃星辰"
-  },
-  {
-    "t": "2026-10-21T12:13:50.582Z",
-    "type": "up",
-    "view": "intl",
-    "id": "trae",
-    "name": "Trae 国内版"
   }
 ]
