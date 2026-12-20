@@ -1,5 +1,26 @@
 [
   {
+    "t": "2026-12-20T12:46:09.024Z",
+    "type": "down",
+    "view": "intl",
+    "id": "moonshot",
+    "name": "月之暗面 Kimi"
+  },
+  {
+    "t": "2026-12-20T12:46:09.024Z",
+    "type": "down",
+    "view": "intl",
+    "id": "stepfun",
+    "name": "阶跃星辰"
+  },
+  {
+    "t": "2026-12-20T12:46:09.024Z",
+    "type": "down",
+    "view": "intl",
+    "id": "codegeex",
+    "name": "CodeGeeX"
+  },
+  {
     "t": "2026-12-20T05:41:10.819Z",
     "type": "up",
     "view": "intl",
@@ -1405,28 +1426,6 @@
   {
     "t": "2026-10-21T21:59:00.795Z",
     "type": "down",
-    "view": "intl",
-    "id": "stepfun",
-    "name": "阶跃星辰"
-  },
-  {
-    "t": "2026-10-21T21:59:00.795Z",
-    "type": "down",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
-  },
-  {
-    "t": "2026-10-21T21:59:00.795Z",
-    "type": "models+",
-    "view": "intl",
-    "id": "openrouter",
-    "name": "OpenRouter",
-    "detail": "免费模型 20 → 21"
-  },
-  {
-    "t": "2026-10-21T12:13:50.582Z",
-    "type": "up",
     "view": "intl",
     "id": "stepfun",
     "name": "阶跃星辰"
