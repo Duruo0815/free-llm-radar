@@ -1,5 +1,26 @@
 [
   {
+    "t": "2026-12-21T15:59:04.965Z",
+    "type": "down",
+    "view": "intl",
+    "id": "qianfan",
+    "name": "百度千帆"
+  },
+  {
+    "t": "2026-12-21T15:59:04.965Z",
+    "type": "down",
+    "view": "intl",
+    "id": "stepfun",
+    "name": "阶跃星辰"
+  },
+  {
+    "t": "2026-12-21T15:59:04.965Z",
+    "type": "up",
+    "view": "intl",
+    "id": "poe",
+    "name": "Poe"
+  },
+  {
     "t": "2026-12-21T06:05:04.709Z",
     "type": "down",
     "view": "intl",
@@ -1407,26 +1428,5 @@
     "view": "intl",
     "id": "qianfan",
     "name": "百度千帆"
-  },
-  {
-    "t": "2026-10-24T11:27:32.090Z",
-    "type": "down",
-    "view": "intl",
-    "id": "stepfun",
-    "name": "阶跃星辰"
-  },
-  {
-    "t": "2026-10-24T11:27:32.090Z",
-    "type": "down",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
-  },
-  {
-    "t": "2026-10-22T17:31:01.099Z",
-    "type": "down",
-    "view": "intl",
-    "id": "trae",
-    "name": "Trae 国内版"
   }
 ]
