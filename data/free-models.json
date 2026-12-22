@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-22T14:29:47.690Z",
+  "lastRun": "2026-12-22T23:38:09.596Z",
   "sites": {
     "openrouter": {
-      "count": 19,
+      "count": 18,
       "models": [
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
@@ -18,7 +18,6 @@
         "particle-ai/particle-1:free",
         "prime-intellect/intellect-4:free",
         "recursive/flint-v1.1:free",
-        "scaledown/toolcall-fast:free",
         "scaledown/toolcall:free",
         "z-ai/glm-5.3:free",
         "~recursive/flint-latest:free",
