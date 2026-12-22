@@ -1,19 +1,19 @@
 {
   "view": "intl",
-  "lastRun": "2026-12-21T15:59:03.648Z",
+  "lastRun": "2026-12-22T00:57:45.208Z",
   "results": {
     "zhipu": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 1032
+        "ms": 907
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 243
+        "ms": 469
       },
       "call": {
         "ok": false,
@@ -27,33 +27,13 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 1322
+        "ms": 1214
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 1167
-      },
-      "call": {
-        "ok": false,
-        "level": "nokey",
-        "reason": "未配置密钥",
-        "model": "Qwen/Qwen2.5-7B-Instruct"
-      }
-    },
-    "modelscope": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 1645
-      },
-      "api": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 1183
+        "ms": 1028
       },
       "call": {
         "ok": false,
@@ -67,13 +47,13 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 1271
+        "ms": 722
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 881
+        "ms": 908
       },
       "call": {
         "ok": false,
@@ -82,18 +62,78 @@
         "model": "qwen-flash"
       }
     },
-    "hunyuan": {
+    "spark": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 1741
+        "ms": 2317
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 2716
+        "ms": 1172
+      },
+      "call": {
+        "ok": false,
+        "level": "nokey",
+        "reason": "未配置密钥",
+        "model": "lite"
+      }
+    },
+    "modelscope": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 1720
+      },
+      "api": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 1786
+      },
+      "call": {
+        "ok": false,
+        "level": "nokey",
+        "reason": "未配置密钥",
+        "model": "Qwen/Qwen2.5-7B-Instruct"
+      }
+    },
+    "google-ai-studio": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 508
+      },
+      "api": {
+        "status": 403,
+        "ok": false,
+        "alive": true,
+        "ms": 75
+      },
+      "call": {
+        "ok": false,
+        "level": "nokey",
+        "reason": "未配置密钥",
+        "model": "gemini-2.5-flash"
+      }
+    },
+    "hunyuan": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 2230
+      },
+      "api": {
+        "status": 401,
+        "ok": false,
+        "alive": true,
+        "ms": 1922
       },
       "call": {
         "ok": false,
@@ -102,18 +142,58 @@
         "model": "hunyuan-lite"
       }
     },
+    "openrouter": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 126
+      },
+      "api": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 30
+      },
+      "call": {
+        "ok": false,
+        "level": "nokey",
+        "reason": "未配置密钥",
+        "model": "deepseek/deepseek-r1:free"
+      }
+    },
+    "groq": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 111
+      },
+      "api": {
+        "status": 401,
+        "ok": false,
+        "alive": true,
+        "ms": 163
+      },
+      "call": {
+        "ok": false,
+        "level": "nokey",
+        "reason": "未配置密钥",
+        "model": "llama-3.3-70b-versatile"
+      }
+    },
     "ark": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 1539
+        "ms": 2053
       },
       "api": {
         "status": 0,
         "ok": false,
         "alive": false,
-        "ms": 473,
+        "ms": 301,
         "error": "ETIMEDOUT"
       },
       "call": {
@@ -123,78 +203,18 @@
         "model": "doubao-seed-1.6-flash-250815"
       }
     },
-    "openrouter": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 106
-      },
-      "api": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 21
-      },
-      "call": {
-        "ok": false,
-        "level": "nokey",
-        "reason": "未配置密钥",
-        "model": "deepseek/deepseek-r1:free"
-      }
-    },
-    "spark": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 3522
-      },
-      "api": {
-        "status": 401,
-        "ok": false,
-        "alive": true,
-        "ms": 1104
-      },
-      "call": {
-        "ok": false,
-        "level": "nokey",
-        "reason": "未配置密钥",
-        "model": "lite"
-      }
-    },
-    "google-ai-studio": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 234
-      },
-      "api": {
-        "status": 403,
-        "ok": false,
-        "alive": true,
-        "ms": 30
-      },
-      "call": {
-        "ok": false,
-        "level": "nokey",
-        "reason": "未配置密钥",
-        "model": "gemini-2.5-flash"
-      }
-    },
     "github-models": {
       "website": {
         "status": 404,
         "ok": false,
         "alive": true,
-        "ms": 68
+        "ms": 161
       },
       "api": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 63
+        "ms": 196
       },
       "call": {
         "ok": false,
@@ -203,38 +223,18 @@
         "model": "openai/gpt-4.1-mini"
       }
     },
-    "groq": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 110
-      },
-      "api": {
-        "status": 401,
-        "ok": false,
-        "alive": true,
-        "ms": 120
-      },
-      "call": {
-        "ok": false,
-        "level": "nokey",
-        "reason": "未配置密钥",
-        "model": "llama-3.3-70b-versatile"
-      }
-    },
     "cerebras": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 223
+        "ms": 638
       },
       "api": {
         "status": 403,
         "ok": false,
         "alive": true,
-        "ms": 91
+        "ms": 309
       },
       "call": {
         "ok": false,
@@ -243,32 +243,18 @@
         "model": "gpt-oss-120b"
       }
     },
-    "cloudflare-ai": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 94
-      },
-      "api": {
-        "status": 404,
-        "ok": false,
-        "alive": true,
-        "ms": 117
-      }
-    },
     "mistral": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 87
+        "ms": 180
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 145
+        "ms": 509
       },
       "call": {
         "ok": false,
@@ -277,24 +263,18 @@
         "model": "mistral-small-latest"
       }
     },
-    "cohere": {
+    "cloudflare-ai": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 185
+        "ms": 449
       },
       "api": {
-        "status": 401,
+        "status": 404,
         "ok": false,
         "alive": true,
-        "ms": 175
-      },
-      "call": {
-        "ok": false,
-        "level": "nokey",
-        "reason": "未配置密钥",
-        "model": "command-r7b-12-2024"
+        "ms": 217
       }
     },
     "moonshot": {
@@ -302,13 +282,13 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 2386
+        "ms": 1129
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 1639
+        "ms": 1533
       },
       "call": {
         "ok": false,
@@ -317,26 +297,24 @@
         "model": "moonshot-v1-8k"
       }
     },
-    "yuluoqianxi": {
+    "cohere": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 2361
-      }
-    },
-    "nanogpt": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 672
+        "ms": 276
       },
       "api": {
-        "status": 200,
-        "ok": true,
+        "status": 401,
+        "ok": false,
         "alive": true,
-        "ms": 520
+        "ms": 1052
+      },
+      "call": {
+        "ok": false,
+        "level": "nokey",
+        "reason": "未配置密钥",
+        "model": "command-r7b-12-2024"
       }
     },
     "vgpt": {
@@ -344,13 +322,35 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 815
+        "ms": 181
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 512
+        "ms": 183
+      }
+    },
+    "yuluoqianxi": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 2513
+      }
+    },
+    "nanogpt": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 161
+      },
+      "api": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 1038
       }
     },
     "sambanova": {
@@ -358,13 +358,13 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 358
+        "ms": 706
       },
       "api": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 570
+        "ms": 598
       },
       "call": {
         "ok": false,
@@ -378,13 +378,33 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 48
+        "ms": 42
       },
       "api": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 61
+        "ms": 160
+      }
+    },
+    "qianfan": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 5520
+      },
+      "api": {
+        "status": 403,
+        "ok": false,
+        "alive": true,
+        "ms": 1443
+      },
+      "call": {
+        "ok": false,
+        "level": "nokey",
+        "reason": "未配置密钥",
+        "model": "ernie-speed-128k"
       }
     },
     "ovh": {
@@ -392,34 +412,20 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 125
+        "ms": 405
       },
       "api": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 460
+        "ms": 791
       },
       "call": {
         "ok": true,
         "status": 200,
-        "ms": 577,
+        "ms": 911,
         "model": "gpt-oss-120b",
         "reason": ""
-      }
-    },
-    "chatanywhere": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 3693
-      },
-      "api": {
-        "status": 401,
-        "ok": false,
-        "alive": true,
-        "ms": 905
       }
     },
     "tokenrouter": {
@@ -427,13 +433,41 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 439
+        "ms": 200
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 60
+        "ms": 148
+      }
+    },
+    "chatanywhere": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 3728
+      },
+      "api": {
+        "status": 401,
+        "ok": false,
+        "alive": true,
+        "ms": 2434
+      }
+    },
+    "sensenova": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 1164
+      },
+      "api": {
+        "status": 404,
+        "ok": false,
+        "alive": true,
+        "ms": 1380
       }
     },
     "nvidia-nim": {
@@ -441,13 +475,13 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 8151
+        "ms": 8233
       },
       "api": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 89
+        "ms": 159
       },
       "call": {
         "ok": false,
@@ -461,13 +495,13 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 3314
+        "ms": 3143
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 1064
+        "ms": 974
       },
       "call": {
         "ok": false,
@@ -476,26 +510,18 @@
         "model": "abab6.5s-chat"
       }
     },
-    "bai": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 2182
-      }
-    },
     "vercel-gateway": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 71
+        "ms": 175
       },
       "api": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 42
+        "ms": 129
       },
       "call": {
         "ok": false,
@@ -504,32 +530,26 @@
         "model": "openai/gpt-4o-mini"
       }
     },
-    "a4f": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 131
-      },
-      "api": {
-        "status": 521,
-        "ok": false,
-        "alive": true,
-        "ms": 333
-      }
-    },
     "zukijourney": {
       "website": {
         "status": 403,
         "ok": false,
         "alive": true,
-        "ms": 141
+        "ms": 119
       },
       "api": {
         "status": 403,
         "ok": false,
         "alive": true,
-        "ms": 158
+        "ms": 121
+      }
+    },
+    "bai": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 1879
       }
     },
     "aixplain": {
@@ -537,7 +557,45 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 123
+        "ms": 170
+      }
+    },
+    "trae": {
+      "website": {
+        "status": 403,
+        "ok": false,
+        "alive": true,
+        "ms": 2028
+      }
+    },
+    "a4f": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 752
+      },
+      "api": {
+        "status": 521,
+        "ok": false,
+        "alive": true,
+        "ms": 2791
+      }
+    },
+    "copilot": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 1141
+      }
+    },
+    "cursor": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 412
       }
     },
     "zcode": {
@@ -545,7 +603,7 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 715
+        "ms": 3384
       }
     },
     "zai": {
@@ -553,13 +611,13 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 2643
+        "ms": 3878
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 434
+        "ms": 629
       },
       "call": {
         "ok": false,
@@ -568,86 +626,26 @@
         "model": "glm-4.5-flash"
       }
     },
-    "stepfun": {
-      "website": {
-        "status": 0,
-        "ok": false,
-        "alive": false,
-        "ms": 755,
-        "error": "ETIMEDOUT"
-      },
-      "api": {
-        "status": 401,
-        "ok": false,
-        "alive": true,
-        "ms": 6620
-      }
-    },
-    "cursor": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 67
-      }
-    },
-    "copilot": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 221
-      }
-    },
     "windsurf": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 509
+        "ms": 542
       }
     },
-    "sensenova": {
+    "stepfun": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 2609
+        "ms": 3131
       },
       "api": {
-        "status": 404,
+        "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 5333
-      }
-    },
-    "trae": {
-      "website": {
-        "status": 403,
-        "ok": false,
-        "alive": true,
-        "ms": 1527
-      }
-    },
-    "qianfan": {
-      "website": {
-        "status": 0,
-        "ok": false,
-        "alive": false,
-        "ms": 15002,
-        "error": "AbortError"
-      },
-      "api": {
-        "status": 403,
-        "ok": false,
-        "alive": true,
-        "ms": 1407
-      },
-      "call": {
-        "ok": false,
-        "level": "nokey",
-        "reason": "未配置密钥",
-        "model": "ernie-speed-128k"
+        "ms": 5261
       }
     },
     "codegeex": {
@@ -655,23 +653,7 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 1790
-      }
-    },
-    "workbuddy": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 2284
-      }
-    },
-    "codebuddy": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 1959
+        "ms": 1065
       }
     },
     "comate": {
@@ -679,15 +661,31 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 3206
+        "ms": 1657
       }
     },
-    "lingma": {
+    "workbuddy": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 4333
+        "ms": 1591
+      }
+    },
+    "codebuddy": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 2055
+      }
+    },
+    "yuanbao": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 1227
       }
     },
     "deepseek-app": {
@@ -695,31 +693,7 @@
         "status": 202,
         "ok": true,
         "alive": true,
-        "ms": 94
-      }
-    },
-    "qingyan": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 858
-      }
-    },
-    "doubao": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 2503
-      }
-    },
-    "antigravity": {
-      "website": {
-        "status": 200,
-        "ok": true,
-        "alive": true,
-        "ms": 92
+        "ms": 157
       }
     },
     "deepseek-platform": {
@@ -727,13 +701,13 @@
         "status": 202,
         "ok": true,
         "alive": true,
-        "ms": 89
+        "ms": 143
       },
       "api": {
         "status": 401,
         "ok": false,
         "alive": true,
-        "ms": 436
+        "ms": 417
       },
       "call": {
         "ok": false,
@@ -742,20 +716,36 @@
         "model": "deepseek-chat"
       }
     },
-    "kilo": {
+    "doubao": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 178
+        "ms": 2464
       }
     },
-    "yuanbao": {
+    "qingyan": {
       "website": {
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 1446
+        "ms": 1514
+      }
+    },
+    "antigravity": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 228
+      }
+    },
+    "lingma": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 3637
       }
     },
     "kimi-web": {
@@ -763,7 +753,15 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 688
+        "ms": 572
+      }
+    },
+    "kilo": {
+      "website": {
+        "status": 200,
+        "ok": true,
+        "alive": true,
+        "ms": 409
       }
     },
     "poe": {
@@ -771,7 +769,7 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 270
+        "ms": 377
       }
     },
     "tokenhub": {
@@ -779,7 +777,7 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 677
+        "ms": 552
       }
     },
     "qoder": {
@@ -787,7 +785,7 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 895
+        "ms": 747
       }
     },
     "scnet": {
@@ -795,7 +793,7 @@
         "status": 200,
         "ok": true,
         "alive": true,
-        "ms": 2177
+        "ms": 2243
       }
     }
   }
