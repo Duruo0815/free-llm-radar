@@ -1,5 +1,19 @@
 [
   {
+    "t": "2026-12-23T06:25:30.951Z",
+    "type": "up",
+    "view": "intl",
+    "id": "stepfun",
+    "name": "阶跃星辰"
+  },
+  {
+    "t": "2026-12-23T06:25:30.951Z",
+    "type": "up",
+    "view": "intl",
+    "id": "codegeex",
+    "name": "CodeGeeX"
+  },
+  {
     "t": "2026-12-22T23:38:09.640Z",
     "type": "down",
     "view": "intl",
@@ -1416,19 +1430,5 @@
     "view": "intl",
     "id": "trae",
     "name": "Trae 国内版"
-  },
-  {
-    "t": "2026-10-25T16:42:38.537Z",
-    "type": "up",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
-  },
-  {
-    "t": "2026-10-25T11:55:46.011Z",
-    "type": "down",
-    "view": "intl",
-    "id": "qianfan",
-    "name": "百度千帆"
   }
 ]
