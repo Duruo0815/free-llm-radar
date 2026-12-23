@@ -1,5 +1,27 @@
 [
   {
+    "t": "2026-12-23T14:13:18.595Z",
+    "type": "down",
+    "view": "intl",
+    "id": "stepfun",
+    "name": "阶跃星辰"
+  },
+  {
+    "t": "2026-12-23T14:13:18.595Z",
+    "type": "down",
+    "view": "intl",
+    "id": "codegeex",
+    "name": "CodeGeeX"
+  },
+  {
+    "t": "2026-12-23T14:13:18.595Z",
+    "type": "models+",
+    "view": "intl",
+    "id": "tokenrouter",
+    "name": "TokenRouter",
+    "detail": "免费模型 2 → 3"
+  },
+  {
     "t": "2026-12-23T06:25:30.951Z",
     "type": "up",
     "view": "intl",
@@ -1409,26 +1431,5 @@
     "view": "intl",
     "id": "chatanywhere",
     "name": "ChatAnywhere 免费API"
-  },
-  {
-    "t": "2026-10-25T21:11:46.753Z",
-    "type": "down",
-    "view": "intl",
-    "id": "codegeex",
-    "name": "CodeGeeX"
-  },
-  {
-    "t": "2026-10-25T16:42:38.537Z",
-    "type": "up",
-    "view": "intl",
-    "id": "qianfan",
-    "name": "百度千帆"
-  },
-  {
-    "t": "2026-10-25T16:42:38.537Z",
-    "type": "down",
-    "view": "intl",
-    "id": "trae",
-    "name": "Trae 国内版"
   }
 ]
