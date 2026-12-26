@@ -1,5 +1,12 @@
 [
   {
+    "t": "2026-12-26T13:49:33.079Z",
+    "type": "up",
+    "view": "intl",
+    "id": "sensenova",
+    "name": "商汤日日新 SenseNova"
+  },
+  {
     "t": "2026-12-26T12:16:36.995Z",
     "type": "up",
     "view": "intl",
@@ -1424,12 +1431,5 @@
     "view": "intl",
     "id": "stepfun",
     "name": "阶跃星辰"
-  },
-  {
-    "t": "2026-10-28T06:07:14.833Z",
-    "type": "up",
-    "view": "intl",
-    "id": "sensenova",
-    "name": "商汤日日新 SenseNova"
   }
 ]

@@ -29,7 +29,7 @@
     "minimax": true,
     "stepfun": true,
     "tokenrouter": true,
-    "sensenova": false,
+    "sensenova": true,
     "bai": true,
     "zai": true,
     "vercel-gateway": true,
@@ -65,5 +65,5 @@
     "vgpt": 3
   },
   "deadlineFlags": {},
-  "notifiedAt": "2026-12-26T12:16:37.100Z"
+  "notifiedAt": "2026-12-26T13:49:33.165Z"
 }
