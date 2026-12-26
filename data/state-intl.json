@@ -27,9 +27,9 @@
     "ovh": true,
     "huggingface": true,
     "minimax": true,
-    "stepfun": false,
+    "stepfun": true,
     "tokenrouter": true,
-    "sensenova": true,
+    "sensenova": false,
     "bai": true,
     "zai": true,
     "vercel-gateway": true,
@@ -42,7 +42,7 @@
     "cursor": true,
     "windsurf": true,
     "lingma": true,
-    "codegeex": false,
+    "codegeex": true,
     "comate": true,
     "workbuddy": true,
     "codebuddy": true,
@@ -65,5 +65,5 @@
     "vgpt": 3
   },
   "deadlineFlags": {},
-  "notifiedAt": "2026-12-25T06:48:49.104Z"
+  "notifiedAt": "2026-12-26T12:16:37.100Z"
 }
